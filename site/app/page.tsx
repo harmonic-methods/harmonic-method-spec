@@ -1,7 +1,6 @@
 import { evaluate } from 'flags/next';
 import { SPEC_REPOSITORY_URL } from '@/lib/links';
 import { Agents } from '@/components/home/agents';
-import { Altitude } from '@/components/home/altitude';
 import { Blog } from '@/components/home/blog';
 import { Community } from '@/components/home/community';
 import { Cta } from '@/components/home/cta';
@@ -56,7 +55,6 @@ export default async function HomePage() {
       <Stewardship />
       <Problem />
       <Functions />
-      <Altitude />
       {showTooling && <Agents specReleased={specReleased} />}
       <DocsGrid />
       {showBlog && <Blog />}
