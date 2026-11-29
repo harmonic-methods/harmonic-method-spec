@@ -344,43 +344,6 @@ a.hm-fn-card:hover {
   margin: 0;
 }
 
-/* ── Altitude table ─────────────────────────────────────────────── */
-.hm-table-scroll {
-  overflow-x: auto;
-}
-.hm-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 22px 0;
-  font-size: 14.5px;
-}
-.hm-table th {
-  font-family: var(--cajon-font-mono);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.4px;
-  text-transform: uppercase;
-  color: var(--cajon-text-muted, #616f86);
-  text-align: left;
-  padding: 0 16px 10px 0;
-  border-bottom: 1px solid var(--cajon-color-border-default, rgba(23, 43, 69, 0.12));
-}
-.hm-table td {
-  padding: 13px 16px 13px 0;
-  border-bottom: 1px solid var(--cajon-color-border-subtle, rgba(23, 43, 69, 0.08));
-  color: var(--cajon-text-secondary, #5b6981);
-  line-height: 1.6;
-  vertical-align: top;
-}
-.hm-table td:first-child {
-  color: var(--cajon-text-primary, #172b45);
-  font-weight: 600;
-  white-space: nowrap;
-}
-.hm-table tr:last-child td {
-  border-bottom: 0;
-}
-
 /* ── Blog + video cards ─────────────────────────────────────────── */
 .hm-cards3 {
   display: grid;

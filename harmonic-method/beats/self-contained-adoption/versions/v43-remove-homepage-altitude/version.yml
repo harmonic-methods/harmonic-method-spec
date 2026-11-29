@@ -1,0 +1,26 @@
+beat_version:
+  id: HM-BV-004.43
+  beat: HM-B-004
+  title: Remove the homepage altitude section and publish the update
+  status: active
+  summary: >
+    Remove the homepage Altitude section after the owner found that its trial
+    diagram did not explain the concept clearly. Delete the unused component
+    and dedicated table styles. Publish only this change on the existing
+    production site from a release branch based on the current production commit.
+    HM-N-214 records the decision and publication boundary.
+
+    Done when conformance, type checking and production build pass, the live
+    homepage has no altitude section, the six roles and documentation remain
+    accessible, and the production domain points to a READY deployment.
+  scope: >
+    In: homepage removal, dead styles and component cleanup, release validation,
+    production deployment and a source review request. One maintainer can
+    complete this bounded editorial release in one session. Mark the preceding
+    merged link behavior step delivered.
+    Out: unrelated workspace drafts, documentation rewrites, normative changes,
+    domain configuration and merging without required owner review.
+    Risks: the local workspace predates live edits. Start from the exact live
+    commit and preserve its links and content. Use the verified existing Vercel
+    deployment target and production environment, retain the prior deployment for rollback,
+    and verify the live response after deployment.

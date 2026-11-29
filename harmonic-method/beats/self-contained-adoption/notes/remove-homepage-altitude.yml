@@ -1,0 +1,16 @@
+note:
+  id: HM-N-214
+  type: decision
+  attached_to: HM-B-004
+  beat_version: HM-BV-004.43
+  content: >
+    Remove the homepage Altitude section. The owner reviewed a local diagram,
+    found it did not explain the concept well, requested removal, then explicitly
+    requested deployment. Publish the focused removal from the current live
+    source, preserving newer production content and links.
+  rationale: >
+    The table and trial diagram add a conceptual detour to the homepage.
+    Removing the section keeps the introduction focused on the six roles.
+    The older local workspace includes unrelated drafts, so it is not the
+    publication source. A release branch preserves a reviewable change without
+    bypassing the repository's owner-review requirement for merging to main.
